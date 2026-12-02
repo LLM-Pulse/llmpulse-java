@@ -12,6 +12,7 @@
 |**trackingFrequency** | **String** | How often prompts run (weekly, daily, monthly, ...) |  [optional] |
 |**role** | [**RoleEnum**](#RoleEnum) | Whether the key belongs to the account owner or a team member |  [optional] |
 |**apiKeyProjectIds** | **List&lt;Integer&gt;** | The projects the calling API key is limited to; null for a key that sees the whole account, and for OAuth |  [optional] |
+|**apiKeyExpiresAt** | **OffsetDateTime** | When the calling API key stops working; null for a key that never expires, and for OAuth |  [optional] |
 |**subscription** | [**GetAccount200ResponseSubscription**](GetAccount200ResponseSubscription.md) |  |  [optional] |
 |**limits** | [**GetAccount200ResponseLimits**](GetAccount200ResponseLimits.md) |  |  [optional] |
 |**rateLimits** | [**GetAccount200ResponseRateLimits**](GetAccount200ResponseRateLimits.md) |  |  [optional] |
