@@ -2,7 +2,7 @@
 
 LLM Pulse API
 
-- API version: 1.109.1
+- API version: 1.110.0
 
 - Generator version: 7.24.0
 
@@ -43,7 +43,7 @@ Add this dependency to your project's POM:
 <dependency>
   <groupId>ai.llmpulse</groupId>
   <artifactId>llmpulse-java</artifactId>
-  <version>1.109.1</version>
+  <version>1.110.0</version>
   <scope>compile</scope>
 </dependency>
 ```
@@ -53,7 +53,7 @@ Add this dependency to your project's POM:
 Add this dependency to your project's build file:
 
 ```groovy
-compile "ai.llmpulse:llmpulse-java:1.109.1"
+compile "ai.llmpulse:llmpulse-java:1.110.0"
 ```
 
 ### Others
@@ -66,7 +66,7 @@ mvn clean package
 
 Then manually install the following JARs:
 
-- `target/llmpulse-java-1.109.1.jar`
+- `target/llmpulse-java-1.110.0.jar`
 - `target/lib/*.jar`
 
 ## Getting Started
@@ -185,6 +185,14 @@ Class | Method | HTTP request | Description
 *CustomReportsApi* | [**listCustomReportsWithHttpInfo**](docs/CustomReportsApi.md#listCustomReportsWithHttpInfo) | **GET** /custom_reports | List custom reports
 *CustomReportsApi* | [**sendCustomReport**](docs/CustomReportsApi.md#sendCustomReport) | **POST** /custom_reports/{id}/send | Send a custom report now
 *CustomReportsApi* | [**sendCustomReportWithHttpInfo**](docs/CustomReportsApi.md#sendCustomReportWithHttpInfo) | **POST** /custom_reports/{id}/send | Send a custom report now
+*FactCheckApi* | [**getFactCheckFinding**](docs/FactCheckApi.md#getFactCheckFinding) | **GET** /fact_check/findings/{id} | Get a Fact Check finding (Scale plan or above)
+*FactCheckApi* | [**getFactCheckFindingWithHttpInfo**](docs/FactCheckApi.md#getFactCheckFindingWithHttpInfo) | **GET** /fact_check/findings/{id} | Get a Fact Check finding (Scale plan or above)
+*FactCheckApi* | [**getFactCheckSummary**](docs/FactCheckApi.md#getFactCheckSummary) | **GET** /fact_check/summary | Fact Check summary (Scale plan or above)
+*FactCheckApi* | [**getFactCheckSummaryWithHttpInfo**](docs/FactCheckApi.md#getFactCheckSummaryWithHttpInfo) | **GET** /fact_check/summary | Fact Check summary (Scale plan or above)
+*FactCheckApi* | [**listFactCheckFacts**](docs/FactCheckApi.md#listFactCheckFacts) | **GET** /fact_check/facts | List Fact Check facts (Scale plan or above)
+*FactCheckApi* | [**listFactCheckFactsWithHttpInfo**](docs/FactCheckApi.md#listFactCheckFactsWithHttpInfo) | **GET** /fact_check/facts | List Fact Check facts (Scale plan or above)
+*FactCheckApi* | [**listFactCheckFindings**](docs/FactCheckApi.md#listFactCheckFindings) | **GET** /fact_check/findings | List Fact Check findings (Scale plan or above)
+*FactCheckApi* | [**listFactCheckFindingsWithHttpInfo**](docs/FactCheckApi.md#listFactCheckFindingsWithHttpInfo) | **GET** /fact_check/findings | List Fact Check findings (Scale plan or above)
 *GeoAuditsApi* | [**compareGeoAuditRuns**](docs/GeoAuditsApi.md#compareGeoAuditRuns) | **GET** /geo_audits/{id}/comparison | Compare two GEO audit runs
 *GeoAuditsApi* | [**compareGeoAuditRunsWithHttpInfo**](docs/GeoAuditsApi.md#compareGeoAuditRunsWithHttpInfo) | **GET** /geo_audits/{id}/comparison | Compare two GEO audit runs
 *GeoAuditsApi* | [**createGeoAudits**](docs/GeoAuditsApi.md#createGeoAudits) | **POST** /geo_audits | Create GEO audits
@@ -609,6 +617,24 @@ Class | Method | HTTP request | Description
  - [CustomReportWidgetRef](docs/CustomReportWidgetRef.md)
  - [CustomReportsResponse](docs/CustomReportsResponse.md)
  - [DeleteWebhook200Response](docs/DeleteWebhook200Response.md)
+ - [FactCheckFact](docs/FactCheckFact.md)
+ - [FactCheckFactsResponse](docs/FactCheckFactsResponse.md)
+ - [FactCheckFactsResponseFilters](docs/FactCheckFactsResponseFilters.md)
+ - [FactCheckFindingFields](docs/FactCheckFindingFields.md)
+ - [FactCheckFindingResponse](docs/FactCheckFindingResponse.md)
+ - [FactCheckFindingResponseAllOfExamples](docs/FactCheckFindingResponseAllOfExamples.md)
+ - [FactCheckFindingResponseAllOfFact](docs/FactCheckFindingResponseAllOfFact.md)
+ - [FactCheckFindingResponseAllOfFixImpact](docs/FactCheckFindingResponseAllOfFixImpact.md)
+ - [FactCheckFindingResponseAllOfModels](docs/FactCheckFindingResponseAllOfModels.md)
+ - [FactCheckFindingResponseAllOfPages](docs/FactCheckFindingResponseAllOfPages.md)
+ - [FactCheckFindingsResponse](docs/FactCheckFindingsResponse.md)
+ - [FactCheckFindingsResponseDataInner](docs/FactCheckFindingsResponseDataInner.md)
+ - [FactCheckFindingsResponseFilters](docs/FactCheckFindingsResponseFilters.md)
+ - [FactCheckFixWindow](docs/FactCheckFixWindow.md)
+ - [FactCheckSeriesPoint](docs/FactCheckSeriesPoint.md)
+ - [FactCheckSummaryResponse](docs/FactCheckSummaryResponse.md)
+ - [FactCheckSummaryResponseFindings](docs/FactCheckSummaryResponseFindings.md)
+ - [FactCheckSummaryResponseFirstCheck](docs/FactCheckSummaryResponseFirstCheck.md)
  - [FinalizeProjectDraftRequest](docs/FinalizeProjectDraftRequest.md)
  - [GeoAlert](docs/GeoAlert.md)
  - [GeoAlertEventsInner](docs/GeoAlertEventsInner.md)
