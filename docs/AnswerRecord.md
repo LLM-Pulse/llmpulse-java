@@ -11,6 +11,9 @@ One answer. Without query a row carries response and response_truncated; with qu
 |**id** | **Integer** |  |  |
 |**promptId** | **Integer** |  |  |
 |**promptText** | **String** |  |  |
+|**locationId** | **Integer** | Saved tracking location ID of this answer&#39;s prompt, or null for country-level prompts |  [optional] |
+|**locationLabel** | **String** | Saved tracking location label of this answer&#39;s prompt, or null for country-level prompts |  [optional] |
+|**locationKind** | **String** | Saved tracking location kind (city, neighborhood or point), or null for country-level prompts |  [optional] |
 |**model** | [**ModelEnum**](#ModelEnum) |  |  |
 |**executedAt** | **OffsetDateTime** |  |  |
 |**durationMs** | **BigDecimal** | Milliseconds our pipeline spent processing the collected answer, rounded to one decimal place |  |

@@ -9,6 +9,7 @@
 |------------ | ------------- | ------------- | -------------|
 |**countryCode** | **String** |  |  [optional] |
 |**languageCode** | **String** |  |  [optional] |
+|**location** | [**TrackingLocation**](TrackingLocation.md) |  |  [optional] |
 
 
 

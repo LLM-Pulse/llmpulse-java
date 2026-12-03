@@ -15,6 +15,7 @@ The filters the response was computed with, as the server resolved them. Each en
 |**collectionIds** | **List&lt;Integer&gt;** |  |  [optional] |
 |**domains** | **List&lt;String&gt;** |  |  [optional] |
 |**countryCode** | **String** | Comma-separated country codes |  [optional] |
+|**locationId** | **String** | The location_id parameter as sent (one id, none, or a comma-separated list) |  [optional] |
 |**languageCode** | **String** | Comma-separated language codes |  [optional] |
 |**prompt** | **Integer** | The prompt id filter |  [optional] |
 |**promptType** | **String** | Comma-separated prompt types |  [optional] |

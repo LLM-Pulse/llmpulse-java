@@ -15,6 +15,7 @@ The filters the response was computed with, as the server resolved them. A filte
 |**prompt** | **Integer** | The prompt id filter |  [optional] |
 |**brandKind** | **String** |  |  [optional] |
 |**countryCode** | **String** |  |  [optional] |
+|**locationId** | **String** |  |  [optional] |
 |**languageCode** | **String** |  |  [optional] |
 |**from** | **String** | As given |  [optional] |
 |**to** | **String** | As given |  [optional] |

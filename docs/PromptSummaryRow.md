@@ -21,6 +21,10 @@
 |**appUrl** | **URI** | Opens this prompt in the app. The link names its project, so it opens there for any user with access to that project |  [optional] |
 |**countryCode** | **String** | Country of the prompt, as in /dimensions/prompts |  [optional] |
 |**languageCode** | **String** | Language of the prompt, as in /dimensions/prompts |  [optional] |
+|**location** | [**TrackingLocation**](TrackingLocation.md) |  |  [optional] |
+|**locationId** | **Integer** | Saved tracking location ID, or null for country-level prompts |  [optional] |
+|**locationLabel** | **String** | Saved tracking location label, or null for country-level prompts |  [optional] |
+|**locationKind** | **String** | Saved tracking location kind (city, neighborhood or point), or null for country-level prompts |  [optional] |
 |**promptType** | **String** | Search intent: informational, navigational, commercial or transactional. Null until the prompt is classified |  [optional] |
 |**brandKind** | **String** | Brand focus: brand, brand_other or non_brand. Null until the prompt is classified |  [optional] |
 |**tags** | [**List&lt;TagRef&gt;**](TagRef.md) | Every tag the prompt belongs to |  [optional] |

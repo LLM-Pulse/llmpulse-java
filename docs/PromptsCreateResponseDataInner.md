@@ -9,6 +9,7 @@
 |------------ | ------------- | ------------- | -------------|
 |**id** | **Integer** |  |  [optional] |
 |**rawInput** | **String** |  |  [optional] |
+|**locationId** | **Integer** |  |  [optional] |
 |**status** | [**StatusEnum**](#StatusEnum) |  |  [optional] |
 
 

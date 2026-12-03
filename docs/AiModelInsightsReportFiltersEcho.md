@@ -12,6 +12,7 @@ The filters a position distribution or AI Overview report was computed with, as 
 |**to** | **OffsetDateTime** |  |  |
 |**granularity** | [**GranularityEnum**](#GranularityEnum) |  |  |
 |**countryCode** | **String** | Comma-separated country codes |  [optional] |
+|**locationId** | **String** | Comma-separated location ids or none |  [optional] |
 |**languageCode** | **String** | Comma-separated language codes |  [optional] |
 |**collectionId** | **String** | Comma-separated collection ids |  [optional] |
 |**promptType** | **String** | Comma-separated prompt types |  [optional] |

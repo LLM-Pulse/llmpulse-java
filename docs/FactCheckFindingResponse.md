@@ -15,6 +15,7 @@
 |**status** | [**StatusEnum**](#StatusEnum) |  |  |
 |**fixedAt** | **OffsetDateTime** | When someone marked the source of the error fixed |  [optional] |
 |**projectId** | **Integer** |  |  |
+|**factSheet** | [**FactCheckSheetRef**](FactCheckSheetRef.md) |  |  [optional] |
 |**from** | **LocalDate** |  |  [optional] |
 |**to** | **LocalDate** |  |  [optional] |
 |**explanation** | **String** | Why the claim is wrong |  [optional] |

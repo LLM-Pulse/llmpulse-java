@@ -2,7 +2,7 @@
 
 LLM Pulse API
 
-- API version: 1.110.0
+- API version: 1.112.1
 
 - Generator version: 7.24.0
 
@@ -43,7 +43,7 @@ Add this dependency to your project's POM:
 <dependency>
   <groupId>ai.llmpulse</groupId>
   <artifactId>llmpulse-java</artifactId>
-  <version>1.110.0</version>
+  <version>1.112.1</version>
   <scope>compile</scope>
 </dependency>
 ```
@@ -53,7 +53,7 @@ Add this dependency to your project's POM:
 Add this dependency to your project's build file:
 
 ```groovy
-compile "ai.llmpulse:llmpulse-java:1.110.0"
+compile "ai.llmpulse:llmpulse-java:1.112.1"
 ```
 
 ### Others
@@ -66,7 +66,7 @@ mvn clean package
 
 Then manually install the following JARs:
 
-- `target/llmpulse-java-1.110.0.jar`
+- `target/llmpulse-java-1.112.1.jar`
 - `target/lib/*.jar`
 
 ## Getting Started
@@ -193,6 +193,8 @@ Class | Method | HTTP request | Description
 *FactCheckApi* | [**listFactCheckFactsWithHttpInfo**](docs/FactCheckApi.md#listFactCheckFactsWithHttpInfo) | **GET** /fact_check/facts | List Fact Check facts (Scale plan or above)
 *FactCheckApi* | [**listFactCheckFindings**](docs/FactCheckApi.md#listFactCheckFindings) | **GET** /fact_check/findings | List Fact Check findings (Scale plan or above)
 *FactCheckApi* | [**listFactCheckFindingsWithHttpInfo**](docs/FactCheckApi.md#listFactCheckFindingsWithHttpInfo) | **GET** /fact_check/findings | List Fact Check findings (Scale plan or above)
+*FactCheckApi* | [**listFactCheckSheets**](docs/FactCheckApi.md#listFactCheckSheets) | **GET** /fact_check/sheets | List Fact Check fact sheets (Scale plan or above)
+*FactCheckApi* | [**listFactCheckSheetsWithHttpInfo**](docs/FactCheckApi.md#listFactCheckSheetsWithHttpInfo) | **GET** /fact_check/sheets | List Fact Check fact sheets (Scale plan or above)
 *GeoAuditsApi* | [**compareGeoAuditRuns**](docs/GeoAuditsApi.md#compareGeoAuditRuns) | **GET** /geo_audits/{id}/comparison | Compare two GEO audit runs
 *GeoAuditsApi* | [**compareGeoAuditRunsWithHttpInfo**](docs/GeoAuditsApi.md#compareGeoAuditRunsWithHttpInfo) | **GET** /geo_audits/{id}/comparison | Compare two GEO audit runs
 *GeoAuditsApi* | [**createGeoAudits**](docs/GeoAuditsApi.md#createGeoAudits) | **POST** /geo_audits | Create GEO audits
@@ -237,6 +239,16 @@ Class | Method | HTTP request | Description
 *GeoWriterApi* | [**updateIntelligenceTaskContentWithHttpInfo**](docs/GeoWriterApi.md#updateIntelligenceTaskContentWithHttpInfo) | **PATCH** /intelligence_tasks/{id} | Edit GEO Writer task content
 *HealthApi* | [**ping**](docs/HealthApi.md#ping) | **GET** /ping | Health check
 *HealthApi* | [**pingWithHttpInfo**](docs/HealthApi.md#pingWithHttpInfo) | **GET** /ping | Health check
+*LocationsApi* | [**createLocation**](docs/LocationsApi.md#createLocation) | **POST** /locations | Create a location
+*LocationsApi* | [**createLocationWithHttpInfo**](docs/LocationsApi.md#createLocationWithHttpInfo) | **POST** /locations | Create a location
+*LocationsApi* | [**deleteLocation**](docs/LocationsApi.md#deleteLocation) | **DELETE** /locations/{id} | Delete a location
+*LocationsApi* | [**deleteLocationWithHttpInfo**](docs/LocationsApi.md#deleteLocationWithHttpInfo) | **DELETE** /locations/{id} | Delete a location
+*LocationsApi* | [**findLocation**](docs/LocationsApi.md#findLocation) | **GET** /locations/lookup | Look up candidate locations
+*LocationsApi* | [**findLocationWithHttpInfo**](docs/LocationsApi.md#findLocationWithHttpInfo) | **GET** /locations/lookup | Look up candidate locations
+*LocationsApi* | [**listLocations**](docs/LocationsApi.md#listLocations) | **GET** /dimensions/locations | List locations
+*LocationsApi* | [**listLocationsWithHttpInfo**](docs/LocationsApi.md#listLocationsWithHttpInfo) | **GET** /dimensions/locations | List locations
+*LocationsApi* | [**updateLocation**](docs/LocationsApi.md#updateLocation) | **PATCH** /locations/{id} | Rename a location
+*LocationsApi* | [**updateLocationWithHttpInfo**](docs/LocationsApi.md#updateLocationWithHttpInfo) | **PATCH** /locations/{id} | Rename a location
 *MentionsCitationsApi* | [**listAllCitations**](docs/MentionsCitationsApi.md#listAllCitations) | **GET** /dimensions/all_citations | List all citations (brand + competitor)
 *MentionsCitationsApi* | [**listAllCitationsWithHttpInfo**](docs/MentionsCitationsApi.md#listAllCitationsWithHttpInfo) | **GET** /dimensions/all_citations | List all citations (brand + competitor)
 *MentionsCitationsApi* | [**listAllMentions**](docs/MentionsCitationsApi.md#listAllMentions) | **GET** /dimensions/all_mentions | List all mentions (brand + competitor)
@@ -249,6 +261,8 @@ Class | Method | HTTP request | Description
 *MentionsCitationsApi* | [**listCompetitorMentionsWithHttpInfo**](docs/MentionsCitationsApi.md#listCompetitorMentionsWithHttpInfo) | **GET** /dimensions/competitor_mentions | List competitor mentions
 *MentionsCitationsApi* | [**listMentions**](docs/MentionsCitationsApi.md#listMentions) | **GET** /dimensions/mentions | List brand mentions
 *MentionsCitationsApi* | [**listMentionsWithHttpInfo**](docs/MentionsCitationsApi.md#listMentionsWithHttpInfo) | **GET** /dimensions/mentions | List brand mentions
+*MetricsApi* | [**getLocationMetrics**](docs/MetricsApi.md#getLocationMetrics) | **GET** /metrics/locations | Per-location visibility metrics
+*MetricsApi* | [**getLocationMetricsWithHttpInfo**](docs/MetricsApi.md#getLocationMetricsWithHttpInfo) | **GET** /metrics/locations | Per-location visibility metrics
 *MetricsApi* | [**getPromptSummary**](docs/MetricsApi.md#getPromptSummary) | **GET** /metrics/prompt_summary | Per-prompt metrics summary
 *MetricsApi* | [**getPromptSummaryWithHttpInfo**](docs/MetricsApi.md#getPromptSummaryWithHttpInfo) | **GET** /metrics/prompt_summary | Per-prompt metrics summary
 *MetricsApi* | [**getShareOfVoice**](docs/MetricsApi.md#getShareOfVoice) | **GET** /metrics/sov | Share of Voice
@@ -632,6 +646,10 @@ Class | Method | HTTP request | Description
  - [FactCheckFindingsResponseFilters](docs/FactCheckFindingsResponseFilters.md)
  - [FactCheckFixWindow](docs/FactCheckFixWindow.md)
  - [FactCheckSeriesPoint](docs/FactCheckSeriesPoint.md)
+ - [FactCheckSheet](docs/FactCheckSheet.md)
+ - [FactCheckSheetCollection](docs/FactCheckSheetCollection.md)
+ - [FactCheckSheetRef](docs/FactCheckSheetRef.md)
+ - [FactCheckSheetsResponse](docs/FactCheckSheetsResponse.md)
  - [FactCheckSummaryResponse](docs/FactCheckSummaryResponse.md)
  - [FactCheckSummaryResponseFindings](docs/FactCheckSummaryResponseFindings.md)
  - [FactCheckSummaryResponseFirstCheck](docs/FactCheckSummaryResponseFirstCheck.md)
@@ -685,6 +703,19 @@ Class | Method | HTTP request | Description
  - [LocalBusinessesResponse](docs/LocalBusinessesResponse.md)
  - [LocalBusinessesTotals](docs/LocalBusinessesTotals.md)
  - [LocalesResponse](docs/LocalesResponse.md)
+ - [LocationCreateRequest](docs/LocationCreateRequest.md)
+ - [LocationDeleteResponse](docs/LocationDeleteResponse.md)
+ - [LocationLookupResponse](docs/LocationLookupResponse.md)
+ - [LocationMetricsByModel](docs/LocationMetricsByModel.md)
+ - [LocationMetricsItem](docs/LocationMetricsItem.md)
+ - [LocationMetricsKpiHighlight](docs/LocationMetricsKpiHighlight.md)
+ - [LocationMetricsKpis](docs/LocationMetricsKpis.md)
+ - [LocationMetricsLeader](docs/LocationMetricsLeader.md)
+ - [LocationMetricsLocation](docs/LocationMetricsLocation.md)
+ - [LocationMetricsResponse](docs/LocationMetricsResponse.md)
+ - [LocationResponse](docs/LocationResponse.md)
+ - [LocationUpdateRequest](docs/LocationUpdateRequest.md)
+ - [LocationsListResponse](docs/LocationsListResponse.md)
  - [MentionRecord](docs/MentionRecord.md)
  - [MentionsResponse](docs/MentionsResponse.md)
  - [MetricsFiltersEcho](docs/MetricsFiltersEcho.md)
@@ -885,6 +916,9 @@ Class | Method | HTTP request | Description
  - [TimeseriesSeries](docs/TimeseriesSeries.md)
  - [TopSourcesResponse](docs/TopSourcesResponse.md)
  - [TopSourcesResponseDataInner](docs/TopSourcesResponseDataInner.md)
+ - [TrackingLocation](docs/TrackingLocation.md)
+ - [TrackingLocationCandidate](docs/TrackingLocationCandidate.md)
+ - [TrackingLocationListItem](docs/TrackingLocationListItem.md)
  - [TrustpilotReplies](docs/TrustpilotReplies.md)
  - [UpdateAnnotationRequest](docs/UpdateAnnotationRequest.md)
  - [UpdateCollectionRequest](docs/UpdateCollectionRequest.md)
